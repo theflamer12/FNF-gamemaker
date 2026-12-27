@@ -27,7 +27,9 @@
     {"$GMFolder":"","%Name":"Timelines","folderPath":"folders/Timelines.yy","name":"Timelines","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
-  "IncludedFiles":[],
+  "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"hi.fnfgm","CopyToMask":-1,"filePath":"datafiles","name":"hi.fnfgm","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+  ],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
@@ -41,9 +43,12 @@
     {"id":{"name":"obj_note","path":"objects/obj_note/obj_note.yy",},},
     {"id":{"name":"obj_strumline","path":"objects/obj_strumline/obj_strumline.yy",},},
     {"id":{"name":"rm_charter","path":"rooms/rm_charter/rm_charter.yy",},},
+    {"id":{"name":"rm_init","path":"rooms/rm_init/rm_init.yy",},},
     {"id":{"name":"rm_template","path":"rooms/rm_template/rm_template.yy",},},
     {"id":{"name":"charter_util","path":"scripts/charter_util/charter_util.yy",},},
+    {"id":{"name":"ease_util","path":"scripts/ease_util/ease_util.yy",},},
     {"id":{"name":"game_constant","path":"scripts/game_constant/game_constant.yy",},},
+    {"id":{"name":"math_util","path":"scripts/math_util/math_util.yy",},},
     {"id":{"name":"note_util","path":"scripts/note_util/note_util.yy",},},
     {"id":{"name":"bgm_dadbattle","path":"sounds/bgm_dadbattle/bgm_dadbattle.yy",},},
     {"id":{"name":"spr_bf","path":"sprites/spr_bf/spr_bf.yy",},},
@@ -52,8 +57,9 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_charter","path":"rooms/rm_charter/rm_charter.yy",},},
+    {"roomId":{"name":"rm_init","path":"rooms/rm_init/rm_init.yy",},},
     {"roomId":{"name":"rm_template","path":"rooms/rm_template/rm_template.yy",},},
+    {"roomId":{"name":"rm_charter","path":"rooms/rm_charter/rm_charter.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
