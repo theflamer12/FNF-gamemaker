@@ -1,0 +1,2 @@
+///@description 
+	type = NOTE.LEFT;
