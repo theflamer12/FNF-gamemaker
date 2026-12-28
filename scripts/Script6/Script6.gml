@@ -9,6 +9,17 @@ enum NOTE
 	ALL
 }
 
+function song_get_position()
+{
+	return audio_sound_get_track_position(obj_level.song) * 1000;
+}
+
+function note_get_y(index)
+{
+	// 0.45 is a pixel per milli-seconds
+	return 0.45 * (song_get_position() - global.notes[| index].note_pos) * obj_level.scroll_speed * (global.downscroll ? 1 : -1);
+}
+
 function note_create(type, pos, event = noone)
 {
 	if(note_check_pos(type, pos))
@@ -17,7 +28,7 @@ function note_create(type, pos, event = noone)
 	ds_list_add(global.notes,
 	{
 		note_type : type,
-		note_pos : pos,
+		note_pos : pos * 1000,
 		note_event : event,
 	});
 }

@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"note_util",
+  "%Name":"Script6",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"note_util",
+  "name":"Script6",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",

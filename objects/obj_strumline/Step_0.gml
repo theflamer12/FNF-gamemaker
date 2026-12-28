@@ -1,6 +1,9 @@
 ///@description 
-	if(audio_sound_get_track_position(obj_level.song) - 1 == global.notes[| 0].note_pos)
+	for(var i = 0; i < ds_list_size(global.notes); i++)
 	{
-		var obj = instance_create_depth(x + (64 * global.notes[| 0].note_type), 200, 0, obj_note);
-		obj.type = global.notes[| 0].note_type;
+		if(global.downscroll ? note_get_y(i) > 0 : note_get_y(i) < room_height)
+		{
+			var obj = instance_create_depth(x + (64 * global.notes[| i].note_type), y + 0.275 * 104, 0, obj_note);
+			obj.index = i;
+		}
 	}

@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"bgm_dadbattle",
+  "%Name":"inst_dadbattle",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":20.61932,
+  "duration":89.361115,
   "exportDir":"",
-  "name":"bgm_dadbattle",
+  "name":"inst_dadbattle",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"bgm_dadbattle.mp3",
+  "soundFile":"inst_dadbattle.ogg",
   "volume":1.0,
 }

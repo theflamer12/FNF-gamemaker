@@ -1,3 +1,3 @@
 ///@description 
 	type = NOTE.LEFT;
-	timer = 0;
+	index = 0;

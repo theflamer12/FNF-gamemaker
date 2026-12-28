@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"vocp_dadbattle",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":89.361115,
+  "exportDir":"",
+  "name":"vocp_dadbattle",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"vocp_dadbattle.ogg",
+  "volume":1.0,
+}

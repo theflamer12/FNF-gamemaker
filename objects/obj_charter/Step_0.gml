@@ -14,7 +14,8 @@
 		note_create(NOTE.DOWN, cursor_pos);
 	
 	if(keyboard_check_pressed(vk_escape))
-	{
+		room_goto(rm_template);
+	/*{
 		var dialog = get_save_filename("", "");
 		
 		if(dialog == "")
