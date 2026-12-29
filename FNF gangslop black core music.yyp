@@ -57,8 +57,8 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_init","path":"rooms/rm_init/rm_init.yy",},},
-    {"roomId":{"name":"rm_charter","path":"rooms/rm_charter/rm_charter.yy",},},
     {"roomId":{"name":"rm_template","path":"rooms/rm_template/rm_template.yy",},},
+    {"roomId":{"name":"rm_charter","path":"rooms/rm_charter/rm_charter.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

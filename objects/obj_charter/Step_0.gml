@@ -14,15 +14,13 @@
 		note_create(NOTE.DOWN, cursor_pos);
 	
 	if(keyboard_check_pressed(vk_escape))
-		room_goto(rm_template);
-	/*{
-		var dialog = get_save_filename("", "");
+	{
+		var dialog = get_save_filename("", ""), file;
 		
 		if(dialog == "")
 			exit;
 		
-		ini_open(dialog + INI_EXTENSION);
-		ini_write_real(INI_SECTION_SONG, INI_KEYS_SONG[0], bpm);
-		ini_write_string(INI_SECTION_SONG, INI_KEYS_SONG[1], ds_list_write(global.notes));
-		ini_close();
+		file = file_text_open_write(dialog + JSON_EXTENSION);
+		file_text_write_string(file, json_stringify({ notes : global.notes }, true));
+		file_text_close(file);
 	}
