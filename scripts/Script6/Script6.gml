@@ -21,6 +21,18 @@ function note_get_y(index)
 	return 0.45 * (song_get_position() - global.notes[index].note_pos) * obj_level.scroll_speed * (global.downscroll ? 1 : -1);
 }
 
+function note_get_x(direction)
+{
+	switch(direction)
+	{
+		case NOTE.LEFT:
+			return 0;
+		
+		default:
+			return 0;
+	}
+}
+
 function note_create(type, pos, event = noone)
 {
 	if(note_check_pos(type, pos))
@@ -29,7 +41,7 @@ function note_create(type, pos, event = noone)
 	array_push(global.notes,
 	{
 		note_type : type,
-		note_pos : pos * 1000,
+		note_pos : pos,
 		note_event : event,
 		note_spawn : false,
 	});

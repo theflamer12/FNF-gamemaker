@@ -37,6 +37,8 @@
   },
   "name":"FNF gangslop black core music",
   "resources":[
+    {"id":{"name":"General info","path":"notes/General info/General info.yy",},},
+    {"id":{"name":"obj_character","path":"objects/obj_character/obj_character.yy",},},
     {"id":{"name":"obj_charter","path":"objects/obj_charter/obj_charter.yy",},},
     {"id":{"name":"obj_game","path":"objects/obj_game/obj_game.yy",},},
     {"id":{"name":"obj_level","path":"objects/obj_level/obj_level.yy",},},
@@ -50,7 +52,7 @@
     {"id":{"name":"inst_dadbattle","path":"sounds/inst_dadbattle/inst_dadbattle.yy",},},
     {"id":{"name":"voco_dadbattle","path":"sounds/voco_dadbattle/voco_dadbattle.yy",},},
     {"id":{"name":"vocp_dadbattle","path":"sounds/vocp_dadbattle/vocp_dadbattle.yy",},},
-    {"id":{"name":"spr_bf","path":"sprites/spr_bf/spr_bf.yy",},},
+    {"id":{"name":"spr_bf_idle","path":"sprites/spr_bf_idle/spr_bf_idle.yy",},},
     {"id":{"name":"spr_charter_arrows","path":"sprites/spr_charter_arrows/spr_charter_arrows.yy",},},
   ],
   "resourceType":"GMProject",

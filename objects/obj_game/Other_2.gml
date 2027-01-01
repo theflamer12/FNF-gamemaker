@@ -1,4 +1,4 @@
 ///@description 
-	global.downscroll = 0;
+	global.downscroll = false;
 	
 	room_goto_next();

@@ -3,7 +3,7 @@
 	{
 		if(global.downscroll ? note_get_y(i) > 0 : note_get_y(i) < room_height)
 		{
-			var obj = instance_create_depth(x + (64 * global.notes[i].note_type), y + 0.275 * 104, 0, obj_note);
+			var obj = instance_create_depth(x + (spacing * global.notes[i].note_type), y + 0.275 * (size/4), 0, obj_note);
 			obj.index = i;
 			obj.image_index = global.notes[i].note_type;
 			
